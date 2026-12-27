@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>황인혁 — 소식</title>
+    <link>https://hwanginhyeok.github.io/portfolio/news/</link>
+    <description>농업과 자율주행을 비롯한 연재 글</description>
+    <language>ko</language>
+    <atom:link href="https://hwanginhyeok.github.io/portfolio/news/rss.xml" rel="self" type="application/rss+xml" />
+
+  </channel>
+</rss>

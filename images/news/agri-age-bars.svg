@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-label="농가인구 중 65세 이상 비중 추이: 2005년 29.1퍼센트에서 2025년 51.3퍼센트">
+<rect width="1200" height="740" fill="#ffffff"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#14181f">
+<text x="90" y="72" font-size="30" font-weight="800" letter-spacing="-0.02em">농가인구 중 65세 이상 비중, 2025년 처음 절반을 넘었다</text>
+<text x="90" y="106" font-size="17" fill="#5b6472">국가데이터처 농림어업총조사 · 2025년은 조사 명부 확대(농지대장 등)로 2020년과 직접 비교 주의</text>
+<text x="80" y="505.0" font-size="14" text-anchor="end" fill="#8892a0">0%</text>
+<line x1="90" y1="400.0" x2="1110" y2="400.0" stroke="#e3e6eb" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="80" y="405.0" font-size="14" text-anchor="end" fill="#8892a0">20%</text>
+<line x1="90" y1="300.0" x2="1110" y2="300.0" stroke="#e3e6eb" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="80" y="305.0" font-size="14" text-anchor="end" fill="#8892a0">40%</text>
+<line x1="90" y1="200.0" x2="1110" y2="200.0" stroke="#e3e6eb" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="80" y="205.0" font-size="14" text-anchor="end" fill="#8892a0">60%</text>
+<line x1="90" y1="500" x2="1110" y2="500" stroke="#e3e6eb" stroke-width="2"/>
+<rect x="112" y="354.5" width="120" height="145.5" rx="6" fill="#c7d4f5"/>
+<text x="172.0" y="340.5" font-size="24" font-weight="800" text-anchor="middle" fill="#14181f">29.1</text>
+<text x="172.0" y="536" font-size="20" font-weight="700" text-anchor="middle">2005</text>
+<rect x="316" y="341.0" width="120" height="159.0" rx="6" fill="#c7d4f5"/>
+<text x="376.0" y="327.0" font-size="24" font-weight="800" text-anchor="middle" fill="#14181f">31.8</text>
+<text x="376.0" y="536" font-size="20" font-weight="700" text-anchor="middle">2010</text>
+<rect x="520" y="308.0" width="120" height="192.0" rx="6" fill="#c7d4f5"/>
+<text x="580.0" y="294.0" font-size="24" font-weight="800" text-anchor="middle" fill="#14181f">38.4</text>
+<text x="580.0" y="536" font-size="20" font-weight="700" text-anchor="middle">2015</text>
+<rect x="724" y="288.5" width="120" height="211.5" rx="6" fill="#c7d4f5"/>
+<text x="784.0" y="274.5" font-size="24" font-weight="800" text-anchor="middle" fill="#14181f">42.3</text>
+<text x="784.0" y="536" font-size="20" font-weight="700" text-anchor="middle">2020</text>
+<rect x="928" y="243.5" width="120" height="256.5" rx="6" fill="#1f5fff"/>
+<text x="988.0" y="229.5" font-size="24" font-weight="800" text-anchor="middle" fill="#1f5fff">51.3</text>
+<text x="988.0" y="536" font-size="20" font-weight="700" text-anchor="middle">2025</text>
+<text x="90" y="568" font-size="15" fill="#5b6472">2025년 51.3%는 전체 인구 고령 비중(20.7%)의 약 2.5배</text>
+<line x1="90" y1="590" x2="1110" y2="590" stroke="#e3e6eb" stroke-width="1"/>
+<text x="90" y="644" font-size="30" font-weight="800" letter-spacing="-0.02em">124.2만 가구</text>
+<text x="90" y="674" font-size="16" fill="#5b6472">농가 수 (2025-12-01)</text>
+<text x="435" y="644" font-size="30" font-weight="800" letter-spacing="-0.02em">0.87 ha</text>
+<text x="435" y="674" font-size="16" fill="#5b6472">농가당 경지면적</text>
+<text x="780" y="644" font-size="30" font-weight="800" letter-spacing="-0.02em">73.9%</text>
+<text x="780" y="674" font-size="16" fill="#5b6472">연매출 1,000만 원 미만 농가</text>
+<text x="90" y="722" font-size="13" fill="#8892a0">출처: 국가데이터처, 2025년 농림어업총조사 결과(확정, 2026-09-29) · 2025년 조사 명부 확대로 2020년과 단순 비교 불가</text>
+</g></svg>
